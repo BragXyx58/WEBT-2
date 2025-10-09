@@ -19,8 +19,8 @@ function ProductCard({ title, price, img, hasIcon }: ProductProps) {
             <button className="buy-btn">Купити</button>
             {hasIcon && (
               <img
-                src="public/icon.png" 
-                alt="Extra icon"
+                src="public/icon.png"
+                alt="Сравнити"
                 className="extra-icon"
               />
             )}
